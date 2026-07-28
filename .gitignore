@@ -1,0 +1,28 @@
+﻿# Visual Studio
+.vs/
+/Project/.vscode/
+
+# Build output
+**/bin/
+**/obj/
+
+# Node.js
+node_modules/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db

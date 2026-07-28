@@ -1,0 +1,8 @@
+cd /d e:\dev2026\Frpect\Project_PBL3\Project
+set CLOUDINARY_CLOUD_NAME=dcevc2b7d
+set CLOUDINARY_UPLOAD_PRESET=UploadAnh
+dotnet run
+
+cd "e:\dev2026\Frpect\Project_PBL3\FrontEnd"
+pnpm dev
+pnpm install  
